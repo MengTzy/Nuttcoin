@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NUTT COIN - To The Moon</title>
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI', Arial, sans-serif;}
+    html {scroll-behavior: smooth;}
+    body {background:#000; color:#fff; line-height:1.6;}
+
+    /* Header */
+    header {
+      background: linear-gradient(135deg,#000,#111,#000);
+      padding:40px 20px;
+      text-align:center;
+      border-bottom:1px solid #222;
+    }
+    header img {
+      max-width:140px;
+      margin-bottom:15px;
+      filter: drop-shadow(0 0 10px #ff9900);
+    }
+    header h1 {
+      font-size:2.5rem;
+      font-weight:bold;
+      color:#ff9900;
+      text-shadow:0 0 10px #ff9900;
+    }
+    header p {
+      font-size:1.1rem;
+      color:#aaa;
+      margin-top:5px;
+    }
+
+    /* Navbar */
+    nav {
+      display:flex;
+      justify-content:center;
+      gap:25px;
+      background:#000;
+      padding:15px;
+      border-bottom:1px solid #222;
+      position:sticky;
+      top:0;
+      z-index:999;
+    }
+    nav a {
+      font-weight:bold;
+      color:#fff;
+      position:relative;
+      transition:0.3s;
+    }
+    nav a::after {
+      content:"";
+      position:absolute;
+      bottom:-5px;
+      left:0;
+      width:0;
+      height:2px;
+      background:#ff9900;
+      transition:0.3s;
+    }
+    nav a:hover {
+      color:#ff9900;
+    }
+    nav a:hover::after {
+      width:100%;
+    }
+
+    /* Hero */
+    .hero {
+      padding:120px 20px;
+      text-align:center;
+      background: radial-gradient(circle at top, #111, #000);
+      animation: fadeIn 2s ease-in;
+    }
+    .hero h2 {
+      font-size:3rem;
+      margin-bottom:15px;
+      color:#fff;
+      text-shadow:0 0 15px #ff9900;
+    }
+    .hero p {
+      font-size:1.3rem;
+      color:#ccc;
+      margin-bottom:30px;
+    }
+    .hero button {
+      background:#ff9900;
+      color:#000;
+      padding:18px 40px;
+      border:none;
+      border-radius:40px;
+      font-size:1.1rem;
+      font-weight:bold;
+      cursor:pointer;
+      transition:.3s;
+      box-shadow:0 0 15px #ff9900;
+    }
+    .hero button:hover {
+      background:#e67e00;
+      transform: scale(1.05);
+      box-shadow:0 0 25px #ff9900;
+    }
+
+    /* Sections */
+    section {
+      padding:80px 20px;
+      max-width:1100px;
+      margin:auto;
+      animation: fadeUp 1.5s ease-in-out;
+    }
+    section h3 {
+      text-align:center;
+      font-size:2.2rem;
+      color:#ff9900;
+      margin-bottom:40px;
+      text-shadow:0 0 10px #ff9900;
+    }
+
+    /* About & HowToBuy */
+    .about, .howtobuy {
+      text-align:center;
+      font-size:1.1rem;
+      color:#ccc;
+    }
+
+    /* Tokenomics */
+    .tokenomics {
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:25px;
+      text-align:center;
+    }
+    .tokenomics .card {
+      background:#111;
+      padding:25px;
+      border-radius:15px;
+      border:1px solid #333;
+      transition:.3s;
+      box-shadow:0 0 5px #000;
+    }
+    .tokenomics .card:hover {
+      border-color:#ff9900;
+      transform:translateY(-10px);
+      box-shadow:0 0 20px #ff9900;
+    }
+
+    /* Roadmap */
+    .roadmap ul {
+      list-style:none;
+      text-align:center;
+      color:#ccc;
+    }
+    .roadmap li {
+      margin:20px 0;
+      padding:15px 20px;
+      border-left:3px solid #ff9900;
+      display:inline-block;
+      background:#111;
+      border-radius:8px;
+      transition:0.3s;
+    }
+    .roadmap li:hover {
+      background:#222;
+      box-shadow:0 0 15px #ff9900;
+    }
+
+    /* Community */
+    .community {
+      text-align:center;
+    }
+    .community a {
+      margin:10px;
+      display:inline-block;
+      padding:15px 25px;
+      border-radius:30px;
+      background:#ff9900;
+      color:#000;
+      font-weight:bold;
+      transition:.3s;
+      box-shadow:0 0 10px #ff9900;
+    }
+    .community a:hover {
+      background:#e67e00;
+      transform:scale(1.05);
+      box-shadow:0 0 20px #ff9900;
+    }
+
+    /* Footer */
+    footer {
+      background:#000;
+      text-align:center;
+      padding:25px;
+      color:#aaa;
+      font-size:.9rem;
+      border-top:1px solid #222;
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from {opacity:0;}
+      to {opacity:1;}
+    }
+    @keyframes fadeUp {
+      from {opacity:0; transform:translateY(40px);}
+      to {opacity:1; transform:translateY(0);}
+    }
+
+    /* Responsive */
+    @media(max-width:768px) {
+      .hero h2 {font-size:2.2rem;}
+      .hero p {font-size:1rem;}
+      nav {flex-wrap:wrap;}
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <img src="nuttcoin.jpg" alt="NUTT COIN Logo">
+    <h1>NUTT COIN</h1>
+    <p>To The Moon 🚀🐿️</p>
+  </header>
+
+  <!-- Navbar -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#tokenomics">Tokenomics</a>
+    <a href="#roadmap">Roadmap</a>
+    <a href="#howtobuy">How to Buy</a>
+    <a href="#community">Community</a>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h2>Join the NUTT COIN Revolution 🐿️</h2>
+    <p>Tired of serious, boring crypto projects? 
+      It's time to stash away those worries and join the most adorable movement in the crypto forest.
+      NUTT COIN is the future of meme coins – fun, rewarding, and community-driven. 
+       Inspired by the unstoppable energy of the squirrel.</p>
+    <button>Buy NUTT COIN Now</button>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <h3>About NUTT COIN</h3>
+    <p>NUTT COIN is a meme token that brings joy, energy, and transparency 
+    to the blockchain space. Inspired by the squirrel, this coin is designed 
+    to be fun, fair, and rewarding for holders worldwide.</p>
+  </section>
+
+  <!-- Tokenomics -->
+  <section id="tokenomics">
+    <h3>Tokenomics</h3>
+    <div class="tokenomics">
+      <div class="card"><h4>Supply</h4><p>1,000,000,000 NUTT</p></div>
+      <div class="card"><h4>Liquidity</h4><p>50% Locked</p></div>
+      <div class="card"><h4>Marketing</h4><p>20% Growth</p></div>
+    </div>
+  </section>
+
+  <!-- Roadmap -->
+  <section id="roadmap" class="roadmap">
+    <h3>Roadmap</h3>
+    <ul>
+      <li>Q1: Launch & Community Building</li>
+      <li>Q2: Exchange Listings</li>
+      <li>Q3: Partnerships</li>
+      <li>Q4: Global Adoption</li>
+    </ul>
+  </section>
+
+  <!-- How to Buy -->
+  <section id="howtobuy" class="howtobuy">
+    <h3>How to Buy</h3>
+    <p>1. Create a crypto wallet (Phantom/Solflare)<br>
+       2. Buy Solana on an exchange<br>
+       3. Connect your wallet to a DEX (e.g., Raydium)<br>
+       4. Swap Solana for NUTT<br>
+       5. Done! Welcome to the NUTT COIN family 🐿️</p>
+  </section>
+
+  <!-- Community -->
+  <section id="community" class="community">
+    <h3>Join Our Community</h3>
+    <a href="https://t.me/nuttcoin">Telegram</a>
+    <a href="https://x.com/CoinNutt">Twitter</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; NUTT COIN Project.</p>
+  </footer>
+</body>
+</html>
